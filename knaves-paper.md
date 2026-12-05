@@ -107,7 +107,7 @@ Each epoch issues half as much as the one before: 10,500,000, then 5,250,000, th
   - **Solvers** climb Page, Squire, Man-at-arms, Sergeant, Knight, moving up after 10 solves within 30 days of their last title change, with bonuses of 2, 4, 10 and 15 knaves (31 in all to reach Knight).
   - **Makers** climb Urchin to Knave by stumping solvers; a higher title lets them publish more puzzles a day (1 to 5).
   - Titles aren't lost for inactivity.
-- **Fair play:** every payout is held 24 hours before it's released. Payouts with signs of collusion are held for review, and confirmed cheating is clawed back during the hold and can lead to suspension.
+- **Fair play:** every payout is held 24 hours before it's released. Flags only label a payout (section 1a); only a solve from the maker's own IP address waits for a person. A payout can be clawed back during the hold for what isn't play: attacks, exploited bugs, stolen keys or posted answers.
 - **Plans:** playing is free (one puzzle and one guess a day). Paid plans give more guesses and puzzles, and are paid in ETH, never in knaves. Payments never issue knaves.
 - **Free picks and guesses are chances to play, not knaves.** A player who confirms an email address banks one free pick, once; Knavz.com sometimes gives every player a free pick or guess. They never expire, have no cash value, can't be traded, and issue nothing by themselves: a knave still comes only from a solve.
 - Every reward above is multiplied by ½ in each later epoch (section 4).

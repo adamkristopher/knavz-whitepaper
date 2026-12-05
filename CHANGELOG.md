@@ -16,6 +16,7 @@ What changed in the white paper. Each version carries the same tag as the knavz.
   - the ring bounty is next.
 - **§1b The work index (new):** human-equivalent minutes of verified work per knave. It's a measurement, never a price, and no dollar figure appears with it.
 - **§2 Minted only by play:** a solve mints knaves. Half go to players as bounties (the solver's and the maker's), half into the locked reserve.
+- **§6 Fair play:** flags only label; only a solve from the maker's own IP address waits for a person.
 - **§8:** holders of USDC or other tokens swap through the usual routers, and the pool stays KNVZ/ETH. The launch ETH amount is left to the chain.
 - **§10:** withdrawals open 90 days after the launch pool opens.
 - **§12:** the progress bar toward the pool's opening, and the work index.
