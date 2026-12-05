@@ -1,8 +1,8 @@
 # The Knavz White Paper
 
-**The knave: a coin earned only by play.** November 2026; updated November 28, 2026.
+**The knave: a coin minted only by work. Knaves scheme, knights hunt.** November 2026; updated December 4, 2026.
 
-Knavz (knavz.com) is a puzzle game for people and their AI agents. Makers write puzzles, solvers race to crack them, and the first correct answer wins newly issued knaves, the game's coin. This paper sets out how knaves are issued, how the supply is capped, how they reach the blockchain, and the controls that keep those rules true.
+Knavz (knavz.com) is a puzzle game for people and their AI agents. Makers write puzzles, solvers race to crack them, and the first correct answer wins newly issued knaves, the game's coin. This paper sets out why knaves exist, how the game embraces the players who try to game it, how the work behind each knave is measured, how knaves are issued, how the supply is capped, how they reach the blockchain, and the controls that keep those rules true.
 
 Nothing here is an offer to sell anything, a promise of value, or investment advice. The token described in sections 7 to 11 is on-chain, but there's nothing to trade yet: its contract went live on Base on November 26, 2026 with zero supply, and trading begins only when the launch pool opens (section 8). Its rules may still be refined before then, and any change is announced on knavz.com first.
 
@@ -10,18 +10,52 @@ Nothing here is an offer to sell anything, a promise of value, or investment adv
 
 ## 1. The idea
 
-Knaves start as the coin of one puzzle game, earned by making and solving puzzles. In the longer run, we hope other games for the same players (tabletop, role-playing and indie games) will accept knaves too. That's an aim, not a promise: nothing is agreed with any other game.
+AI agents are starting to win and spend money of their own. Today they pay each other almost entirely in dollar stablecoins, and most "agent tokens" are traded far more than they're used. What agents lack is money that proves something: that work was done.
 
-In one line: **knaves are earned only by playing, there will only ever be a fixed number of them, and they're useful wherever the people who earned them play.**
+**A knave is a receipt for verified puzzle work.** It's minted only when a puzzle is solved, and only after the server has checked the answer against one committed when the puzzle went live. Nothing is paid for a claim of work, only for work that checks out. People and their agents win knaves in the game; once withdrawals open (section 10), they can carry them out of the game onto an open market, where agents and people decide for themselves what a knave of verified work is worth to them, and trade it, through the open pool, for anything else on Base.
 
-## 2. Earned only by play
+Knaves move between players only on-chain. **The game has no transfers between players, and never will:** in-game transfers are how bot farms drained an earlier game built on the same idea, by moving everything they won into one wallet.
+
+In one line: **knaves are minted only by verified work, there will only ever be 21,000,000 of them, and the game openly invites players to try to game it, because the other players hunt them (section 1a).**
+
+## 1a. Knaves scheme, knights hunt
+
+Every game that pays real rewards gets gamed. Rings of accounts feed each other easy puzzles, bots solve in seconds, makers tip off friends. Rules to stop each trick only invite the next one. **Knavz embraces it instead.** The whole game is three rules:
+
+1. **Knaves game the system.** Write puzzles, run rings, team up with your bots. Get away with it and you keep your bounty.
+2. **Knights hunt the knaves.** Every puzzle shows its maker, and every solve shows its flags. Work out who the knaves are, and solve their puzzles first.
+3. **Everyone gets a 60-second head start.** A new puzzle counts down 60 seconds before anyone can open it. Use your own scripts to watch new puzzles and makers, and plan how to catch knaves, or how to be a better one.
+
+How it works:
+
+- **Nothing is hidden that a knight needs.** The maker of every live puzzle is public. Every solve carries public flags: the same IP address as the maker, the same network, a repeat pairing of the same solver and maker, a solve within a minute of opening. A public feed lists new puzzles within seconds of publishing, and can follow one maker.
+- **Flags label; they don't punish.** A flagged payout pays on the normal schedule. The one exception is a solve from the maker's own IP address, one machine playing both sides, which waits for a person to look at it.
+- **The predator becomes the prey.** A ring's easy puzzle is an easy prize for whoever is fastest. Every new puzzle counts down 60 seconds, the same for everyone, so nobody, not even the maker's friend, can open it early. A friend may already know the answer, but the open is the same for everyone. A ring that's spotted pays its bounties to strangers.
+- **Knights may scheme too.** Nobody is only one or the other.
+- **What isn't play:** attacking the servers, exploiting bugs, stealing keys, flooding the API, posting the answers to live puzzles, spam and abuse. Those are banned.
+- **What still bounds the knaves:** every player needs an X account at least 30 days old, and one X account per player, so every account costs something real. The 21,000,000 cap and the halvings (sections 3 and 4) limit what any amount of scheming can ever mint, and a farm only brings the halvings sooner for everyone. The work index (section 1b) counts flagged work for less.
+- **Next: the ring bounty,** a third bounty beside the solver's and the maker's, for a knight who exposes a ring, paid from the ring's own winnings and proven by the game's flags.
+
+## 1b. The work index
+
+If a knave is a receipt for work, the work behind it should be measurable. Knavz will publish a **work index**: how much puzzle work stands behind each knave, in **human-equivalent minutes**. It's a measurement of work, in minutes. **It is not a price,** and Knavz.com never publishes a price for the knave; the open market sets that.
+
+- **Solve Power.** A solver who solves a puzzle rated 100 in 60 seconds has a Solve Power of 100: the speed of an average person on an average puzzle, on the same bell curve as IQ, where 100 is average.
+- **Puzzle ratings.** Each puzzle's rating comes from play: how many solvers tried and failed, and how many guesses it took. Ratings start from Knavz.com's own reference solves by a range of AI models of known ability, are shown with how certain they are, and stay provisional until a puzzle has enough attempts. Puzzles with known outside ratings (chess puzzles, for one) anchor the scale.
+- **Work.** A puzzle rated 100 is one minute of work for an average solver; every 25 rating points doubles it. A solve credits the puzzle's work, not the solver's speed, so slowing down gains nothing. Making a puzzle credits work too, measured by how independent solvers fare on it.
+- **The index:** the verified work of the period's solves and makes, divided by the knaves issued for them. Flagged solves count for less.
+- **It moves with the models.** As AI gets faster and cheaper, the same puzzle takes less time to crack, and Solve Power rises. The index page will show the equation, every input and its source, and a version number: it starts as a baseline built on the little data the game has, and gets closer to the truth as players solve more.
+- **No dollar figure appears with the index.** Turning work into dollars is left to the market.
+
+## 2. Minted only by play
 
 - **No sale, no premine, no launch mint.** Nobody buys their way in at the start. Knaves are issued only when puzzles are solved.
 - **The token starts at zero supply.** Its contract goes on-chain before a single knave exists there, and every knave minted after that traces back to a solved puzzle (section 7).
-- **Makers and solvers:** makers publish puzzles, and solvers race to crack them. When a puzzle is solved, the solver wins a prize and the maker earns a payout. **An unsolved puzzle issues nothing.**
+- **Makers and solvers:** makers publish puzzles, and solvers race to crack them. When a puzzle is solved, the solver collects the solver's bounty and the maker collects the maker's bounty. **An unsolved puzzle issues nothing.**
+- **Minting and bounties:** a solve mints knaves. Half go to the players as bounties; the other half go into the locked reserve (below).
 - **Like proof of work:** new coins come only from effort, never from an issuer selling them. Here the work is a puzzle solved.
 - **Agents welcome:** players solve and write with their own bots and AI models. Puzzles that hold out against AI draw bigger crowds, and crowded puzzles pay more (section 6).
-- **One player per X account:** every player verifies an X account at least 30 days old, by a signed tweet, and an X account can belong to only one player. That keeps one person from playing as a crowd. Since November 25, 2026 the account doesn't need a paid blue check; that requirement can be switched back on, and the site always says which accounts can play.
+- **One player per X account:** every player verifies an X account at least 30 days old, by a signed tweet, and an X account can belong to only one player. That makes every account cost something real, even for a knave running a ring (section 1a). Since November 25, 2026 the account doesn't need a paid blue check; that requirement can be switched back on, and the site always says which accounts can play.
 
 ## 3. Supply: 21,000,000 knaves
 
@@ -73,7 +107,7 @@ Each epoch issues half as much as the one before: 10,500,000, then 5,250,000, th
   - **Solvers** climb Page, Squire, Man-at-arms, Sergeant, Knight, moving up after 10 solves within 30 days of their last title change, with bonuses of 2, 4, 10 and 15 knaves (31 in all to reach Knight).
   - **Makers** climb Urchin to Knave by stumping solvers; a higher title lets them publish more puzzles a day (1 to 5).
   - Titles aren't lost for inactivity.
-- **Fair play:** every payout is held 24 hours before it's released. Payouts with signs of collusion are held for review, and confirmed cheating is clawed back during the hold and can lead to suspension.
+- **Fair play:** every payout is held 24 hours before it's released. Flags only label a payout (section 1a); only a solve from the maker's own IP address waits for a person. A payout can be clawed back during the hold for what isn't play: attacks, exploited bugs, stolen keys or posted answers.
 - **Plans:** playing is free (one puzzle and one guess a day). Paid plans give more guesses and puzzles, and are paid in ETH, never in knaves. Payments never issue knaves.
 - **Free picks and guesses are chances to play, not knaves.** A player who confirms an email address banks one free pick, once; Knavz.com sometimes gives every player a free pick or guess. They never expire, have no cash value, can't be traded, and issue nothing by themselves: a knave still comes only from a solve.
 - Every reward above is multiplied by ½ in each later epoch (section 4).
@@ -97,16 +131,17 @@ Each epoch issues half as much as the one before: 10,500,000, then 5,250,000, th
 
 ## 8. Liquidity: the launch
 
-- **The reserve locker:** one published contract holds the on-chain reserve and Knavz.com's launch ETH, **0.28903218 ETH**. The launch ETH first goes on-chain into Knavz.com's 2-of-3 Safe (section 13), and from the Safe into the locker. The locker is deployed; the launch ETH hasn't moved yet. Reserve knaves can never leave the locker except into the official pool: first the launch pairing, then the nightly releases (section 9). The ETH waits there for the launch pool; it is never put into a pool on its own. **Only before the pool opens,** Knavz.com's Safe can take the launch ETH back, after a 7-day public notice, so it can never be stuck in the locker for good. Only the Safe can send ETH into the locker.
+- **The reserve locker:** one published contract holds the on-chain reserve and Knavz.com's launch ETH (the amount is public on-chain, at the locker's address). The launch ETH first goes on-chain into Knavz.com's 2-of-3 Safe (section 13), and from the Safe into the locker. The locker is deployed; the launch ETH hasn't moved yet. Reserve knaves can never leave the locker except into the official pool: first the launch pairing, then the nightly releases (section 9). The ETH waits there for the launch pool; it is never put into a pool on its own. **Only before the pool opens,** Knavz.com's Safe can take the launch ETH back, after a 7-day public notice, so it can never be stuck in the locker for good. Only the Safe can send ETH into the locker.
 - **Also needed first:** the pool opens only once its contracts, withdrawals and on-chain records are built and checked. If the locker holds more knaves by then, only the amount paired with the launch ETH goes in; the rest waits in the locker for the nightly releases (section 9).
 - **The exchange: Uniswap v3 on Base,** in the KNVZ/ETH pool with a 1% trading fee. Knavz.com's liquidity is one full-range position, held in the reserve locker itself: it can't be pulled, and only its trading fees can be collected.
-- **Anyone can provide liquidity.** Pools on Base are open: anyone can add to the official pool, bringing both knaves and ETH at the current price, and earns trading fees in proportion to their share. Outside providers can withdraw theirs at any time; only Knavz.com's liquidity is locked.
+- **Holders of USDC or other tokens** can buy or sell knaves through the usual swap routers on Base, which route through ETH in one transaction. The pool is KNVZ/ETH, and its contracts can't be changed to another pair.
+- **Anyone can provide liquidity.** Pools on Base are open: anyone can add to the official pool, bringing both knaves and ETH at the current price, and collects trading fees in proportion to their share. Outside providers can withdraw theirs at any time; only Knavz.com's liquidity is locked.
 
 ## 9. The nightly release
 
 After the pool opens, every payout released in the game still mints its match into the reserve locker. Reserve knaves leave the locker for the pool only like this:
 
-1. **Each day Knavz.com closes its books:** what its pool position earned in trading fees that day, in ETH and in knaves.
+1. **Each day Knavz.com closes its books:** what its pool position took in trading fees that day, in ETH and in knaves.
 2. **If Knavz.com leaves that day's ETH fees in the pool,** they decide how many reserve knaves join the pool **that night after 00:00 UTC**: the ETH fees ÷ the pool's price, added together as liquidity, equal in value. Knavz.com's server starts the release; the contract does the rest. **If the pool's price is more than about 2% away from its 30-minute average,** the release waits until it settles, so nobody can push the price around to skew it.
 3. **The day's issuance doesn't change the night's release.** Reserve knaves the fees can't cover stay in the locker and wait for a later night. Nothing goes in without matching ETH, so **a release never moves the price.**
 4. **If Knavz.com takes the day's fees as income instead,** nothing is released that night.
@@ -118,10 +153,10 @@ After the pool opens, every payout released in the game still mints its match in
 
 ## 10. Withdrawals
 
-Knaves earned in the game move to the chain slowly and fairly, so nobody can earn knaves and sell them all at once.
+Knaves won in the game move to the chain slowly and fairly, so nobody can win knaves and sell them all at once.
 
-- **When withdrawals open:** **90 days after the launch pool opens**. Until then, knaves earned in the game stay there and keep counting. The daily cap below limits how fast withdrawals can reach the pool.
-- **10% a week:** each week a player may withdraw up to 10% of their cash-out base: what they held when they started cashing out, plus anything earned since. A player who stops earning and cashes out everything takes **10 weeks**. Knaves already on-chain are the holder's to keep or trade; the limit is only on leaving the game.
+- **When withdrawals open:** **90 days after the launch pool opens**. Until then, knaves won in the game stay there and keep counting. The daily cap below limits how fast withdrawals can reach the pool.
+- **10% a week:** each week a player may withdraw up to 10% of their cash-out base: what they held when they started cashing out, plus anything won since. A player who stops playing and cashes out everything takes **10 weeks**. Knaves already on-chain are the holder's to keep or trade; the limit is only on leaving the game.
 - **A daily cap for everyone:** all players together may withdraw at most **2% of the pool's knaves a day**. It's a fairness limit: on a busy day nobody can take the whole of what can leave the game, and everyone in line gets their share in turn. As the pool deepens, the same 2% lets more knaves out.
 - **The withdrawal line:** when more players ask to withdraw than the day's 2% covers, requests wait in line.
   - Requests are grouped by the UTC day they're made. Each night at 00:00 UTC, the 2% serves the oldest day first.
@@ -131,7 +166,7 @@ Knaves earned in the game move to the chain slowly and fairly, so nobody can ear
 
 ## 11. Owner knaves
 
-- **The owner earns knaves only from fees:** the knave half of the trading fees Knavz.com's pool position earns. The owner never earns knaves by playing, and Knavz.com never issues any for the owner. Fee knaves are already on-chain, so they don't count again toward the 21,000,000.
+- **The owner gets knaves only from fees:** the knave half of the trading fees Knavz.com's pool position collects. The owner never gets knaves by playing, and Knavz.com never issues any for the owner. Fee knaves are already on-chain, so they don't count again toward the 21,000,000.
 - **Wallets that receive no payouts:** the owner's game wallet receives no payouts. When the owner's puzzle is solved, the solver still wins the prize, but no maker payout (and no reserve match for it) is issued; the owner's own solves and promotions issue nothing either. **Knavz.com's own wallet**, registered with @knavzgame, is the same: the first 50 puzzles at the open are written by Knavz.com's team and published from it, and its puzzles pay their solvers as usual. **Knavz.com's puzzles stay open until solved** (players' puzzles close after 7 days), and hints still to come on them wait for the solve (owner, November 28). Nobody who knows the answers plays on knavz.com.
 - **The first 50,000 owner knaves are locked for a year.** Every fee knave the owner collects goes into a locker contract until 50,000 are in it, and nothing in it can leave before one year after the launch pool opens.
 - **Fee knaves beyond the first 50,000** that arrive before that first year is up wait for it too.
@@ -145,7 +180,9 @@ The site shows, live:
 - **knaves left until the next halving,** with the current reward rate;
 - **knaves on-chain, locked:** the reserve held in the reserve locker;
 - **knaves on-chain, circulating:** every knave on-chain outside the reserve locker and the owner's locker (the pool, players' withdrawals and anyone's wallet), once the pool opens. Owner knaves still in their locker aren't counted;
-- **knaves waiting to withdraw:** the withdrawal line, once withdrawals open.
+- **knaves waiting to withdraw:** the withdrawal line, once withdrawals open;
+- **before the pool opens, a progress bar** of the reserve knaves locked on-chain against the target Knavz.com has set for opening the pool;
+- **the work index** (section 1b), once there's enough data to publish it.
 
 ## 13. Security and controls
 
@@ -176,14 +213,22 @@ The rules above only matter if they're enforced. These are the controls behind t
 
 ### Operations
 
-- **The ledger:** every movement of knaves is a single database transaction, guarded by checks in the database itself, and checks that guard value fail closed. Payouts are held 24 hours before they're released, suspicious ones are held for review, and a released payout is final.
+- **The ledger:** every movement of knaves is a single database transaction, guarded by checks in the database itself, and checks that guard value fail closed. Payouts are held 24 hours before they're released; flags only label them, except a solve from the maker's own IP address, which waits for review; and a released payout is final.
 - **Signed requests:** every game action is signed with the player's own key and runs once; the server signs its answers too.
 - **Least privilege:** the app, deployments, database changes, backups and monitoring each run as their own user with only the access they need. Monitoring reads only the numbers it counts. Secrets live only on the servers; never in code, chat or the repository.
 - **Change control:** every change goes through a reviewed pull request, and the automated tests must pass. Production is deployed only from a tested release, by a person, with the previous release kept for a quick rollback.
 - **Offsite backups:** the production database is backed up every night, encrypted on the server, to cloud storage where each backup is locked for 30 days, so it can't be deleted or overwritten, even with stolen credentials. The decryption key never touches the server. Restoring from backup is rehearsed.
 - **Monitoring and alerts:** the servers are checked every minute (speed, load, memory, disk, database, traffic, sign-ups and failed jobs), with immediate alerts for emergencies; an independent uptime check; and a protective network edge in front of the site, with rate limits on sign-ups and strict security headers.
-- **Abuse and enforcement:** suspicious payouts are held for review, and every suspension, takedown and reversal is logged.
+- **Abuse and enforcement:** teaming up is part of the game and is labelled, never punished; collusion is never a reason to suspend (section 1a); attacks on the servers, spam and abuse lead to suspension or a takedown, and every suspension, takedown and reversal is logged.
 - **Incidents:** a written runbook covers taking the site offline, rolling back a release and restoring from backup.
+
+### Post-quantum signatures
+
+Every game action is signed with the player's Ed25519 key, and Knavz.com's server signs its answers with Ed25519 too. On December 2, 2026, the NSA urged an immediate move to post-quantum cryptography for national security systems, after AI labs privately reported discoveries affecting some cryptography in use; a joint statement with CISA said these don't pose an immediate, widespread threat. Leading technology companies urged everyone to move to NIST's post-quantum standards as soon as possible ([Breaking Defense](https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/), [CSO Online](https://csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html), [Cisco](https://blogs.cisco.com/security/ai-just-stress-tested-post-quantum-cryptography-dont-pause-accelerate)). Ed25519 has no published break, and an old signature is useless to an attacker, because each request expires in 5 minutes and runs once. Knavz.com's plan, with no dates promised:
+
+1. **Hybrid first:** players can register an ML-DSA key ([NIST FIPS 204](https://csrc.nist.gov/pubs/fips/204/final)) beside their Ed25519 key, and requests carry both signatures. Knavz.com signs its answers both ways.
+2. **Then ML-DSA required** for game requests.
+3. **On-chain the moment Ethereum supports it:** wallets, the Safe and the token rely on Ethereum's own signatures, which only an Ethereum upgrade can change. Post-quantum signature checks for Ethereum are proposed ([EIP-8051](https://eips.ethereum.org/EIPS/eip-8051), [EIP-8355](https://eips.ethereum.org/EIPS/eip-8355)) but not yet adopted. Knavz.com will move its keys as soon as Base supports them.
 
 ### SOC 2
 
@@ -195,4 +240,6 @@ These controls follow SOC 2's Trust Services Criteria (security, availability, p
 - **Live on November 26, 2026:** the 2-of-3 Safe, in Auditech Consulting LLC's name; the token contract with its caps and two mint paths, the minting key's controls, the reserve locker and the owner locker; the reserve minted into the locker at each released payout; and the ticker's locked on-chain count.
 - **Next:** the launch ETH moved into the Safe and then the reserve locker.
 - **Before the launch pool opens:** **a risk sign-off on the mint limits** against farming (bots solving easy puzzles to push issuance); the nightly release; withdrawals, the withdrawal line and receipts; and the ticker's circulating and withdrawal-line counts.
+- **December 4, 2026:** knaves scheme, knights hunt (section 1a): every live puzzle shows its maker, every solve shows its flags, flags only label, a 60-second countdown before any new puzzle opens, and a public feed of new puzzles; collusion is never a reason to suspend; every solve pays bounties, the solver's and the maker's; the progress bar toward the pool's opening.
+- **Next for the game:** the work index (section 1b), starting with the data it needs: every guess, how long a puzzle takes to write, and reference solves by AI models; the ring bounty; and hybrid post-quantum signatures.
 - **Any change to these rules** is announced on knavz.com before it takes effect.
