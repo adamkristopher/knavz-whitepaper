@@ -2,7 +2,7 @@
 
 What changed in the white paper. Each version carries the same tag as the knavz.com release it ships with (`vYYYY.MM.DD`), published as a GitHub release. Any change to the rules is announced on knavz.com before it takes effect.
 
-## Unreleased
+## v2026.12.04
 
 **Knaves scheme. Knights hunt.**
 
