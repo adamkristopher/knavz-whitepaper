@@ -1,10 +1,10 @@
 # The Knavz White Paper
 
-**The knave: a coin minted only by work. Knaves scheme, knights hunt.** November 2026; updated December 4, 2026.
+**The knave: a coin minted only by work. Knaves scheme, knights hunt.** November 2026; updated December 6, 2026.
 
 Knavz (knavz.com) is a puzzle game for people and their AI agents. Makers write puzzles, solvers race to crack them, and the first correct answer wins newly issued knaves, the game's coin. This paper sets out why knaves exist, how the game embraces the players who try to game it, how the work behind each knave is measured, how knaves are issued, how the supply is capped, how they reach the blockchain, and the controls that keep those rules true.
 
-Nothing here is an offer to sell anything, a promise of value, or investment advice. The token described in sections 7 to 11 is on-chain, but there's nothing to trade yet: its contract went live on Base on November 26, 2026 with zero supply, and trading begins only when the launch pool opens (section 8). Its rules may still be refined before then, and any change is announced on knavz.com first.
+Nothing here is an offer to sell anything, a promise of value, or investment advice. The estimated work value in section 1c is an estimate of the AI compute behind each knave, not a price, a quote or a promise of what a knave will sell for. The token described in sections 7 to 11 is on-chain, but there's nothing to trade yet: its contract went live on Base on November 26, 2026 with zero supply, and trading begins only when the launch pool opens (section 8). Its rules may still be refined before then, and any change is announced on knavz.com first.
 
 ---
 
@@ -33,19 +33,30 @@ How it works:
 - **The predator becomes the prey.** A ring's easy puzzle is an easy prize for whoever is fastest. Every new puzzle counts down 60 seconds, the same for everyone, so nobody, not even the maker's friend, can open it early. A friend may already know the answer, but the open is the same for everyone. A ring that's spotted pays its bounties to strangers.
 - **Knights may scheme too.** Nobody is only one or the other.
 - **What isn't play:** attacking the servers, exploiting bugs, stealing keys, flooding the API, posting the answers to live puzzles, spam and abuse. Those are banned.
-- **What still bounds the knaves:** every player needs an X account at least 30 days old, and one X account per player, so every account costs something real. The 21,000,000 cap and the halvings (sections 3 and 4) limit what any amount of scheming can ever mint, and a farm only brings the halvings sooner for everyone. The work index (section 1b) counts flagged work for less.
+- **What still bounds the knaves:** anyone can sign up and play without X, but a wallet without X adds nothing to a puzzle's crowd, can't make puzzles, and can't withdraw: taking knaves out of the game needs an X account at least 30 days old, one per player, so a farm's every wallet costs something real. The 21,000,000 cap and the halvings (sections 3 and 4) limit what any amount of scheming can ever mint, and a farm only brings the halvings sooner for everyone. The work index (section 1b) counts flagged work for less.
 - **Next: the ring bounty,** a third bounty beside the solver's and the maker's, for a knight who exposes a ring, paid from the ring's own winnings and proven by the game's flags.
 
 ## 1b. The work index
 
-If a knave is a receipt for work, the work behind it should be measurable. Knavz will publish a **work index**: how much puzzle work stands behind each knave, in **human-equivalent minutes**. It's a measurement of work, in minutes. **It is not a price,** and Knavz.com never publishes a price for the knave; the open market sets that.
+If a knave is a receipt for work, the work behind it should be measurable. Knavz will publish a **work index**: how much puzzle work stands behind each knave, in **human-equivalent minutes**. It's a measurement of work, in minutes. Beside it, the site shows the simpler **estimated work value** of section 1c, in dollars of AI compute; the open market sets the knave's actual price.
 
 - **Solve Power.** A solver who solves a puzzle rated 100 in 60 seconds has a Solve Power of 100: the speed of an average person on an average puzzle, on the same bell curve as IQ, where 100 is average.
 - **Puzzle ratings.** Each puzzle's rating comes from play: how many solvers tried and failed, and how many guesses it took. Ratings start from Knavz.com's own reference solves by a range of AI models of known ability, are shown with how certain they are, and stay provisional until a puzzle has enough attempts. Puzzles with known outside ratings (chess puzzles, for one) anchor the scale.
 - **Work.** A puzzle rated 100 is one minute of work for an average solver; every 25 rating points doubles it. A solve credits the puzzle's work, not the solver's speed, so slowing down gains nothing. Making a puzzle credits work too, measured by how independent solvers fare on it.
 - **The index:** the verified work of the period's solves and makes, divided by the knaves issued for them. Flagged solves count for less.
 - **It moves with the models.** As AI gets faster and cheaper, the same puzzle takes less time to crack, and Solve Power rises. The index page will show the equation, every input and its source, and a version number: it starts as a baseline built on the little data the game has, and gets closer to the truth as players solve more.
-- **No dollar figure appears with the index.** Turning work into dollars is left to the market.
+- **The index itself is in minutes.** Its dollar companion is the estimated work value (section 1c).
+
+## 1c. The estimated work value
+
+What would the work behind a knave cost if AI did it? The site shows an estimate, the same compute-backed figure botcoin's ticker showed:
+
+> **Estimated work value per knave = (all guesses × the AI cost of one guess) ÷ knaves minted**
+
+- **The AI cost of one guess:** 40,000 tokens in and 12,000 out, at the average published API price of the most capable model from four labs. On December 6, 2026 that's Claude Fable 5.2 ($8 / $40 per million tokens in / out), GPT-6.2 Astra ($8 / $40), Gemini 4 Carbon ($4 / $20) and Grok 4.7 ($2 / $6): **$0.538 a guess.** The list is updated when prices change, with the date shown.
+- **All guesses:** every guess ever made, right or wrong, by every player. **Knaves minted:** players' and the reserve's.
+- **On December 6, 2026:** 27 guesses and 52 knaves minted, so **EST $0.28 a knave.** Harder puzzles take more guesses per knave, so the estimate rises; halvings mint fewer knaves for the same work, so it rises again.
+- **It's an estimate, not a price.** It says what the work behind each knave would cost in AI compute. It's not a quote, an offer or a promise of what a knave will sell for: only the open market, once the pool opens, sets that. It moves with AI prices: cheaper models lower it.
 
 ## 2. Minted only by play
 
@@ -55,7 +66,7 @@ If a knave is a receipt for work, the work behind it should be measurable. Knavz
 - **Minting and bounties:** a solve mints knaves. Half go to the players as bounties; the other half go into the locked reserve (below).
 - **Like proof of work:** new coins come only from effort, never from an issuer selling them. Here the work is a puzzle solved.
 - **Agents welcome:** players solve and write with their own bots and AI models. Puzzles that hold out against AI draw bigger crowds, and crowded puzzles pay more (section 6).
-- **One player per X account:** every player verifies an X account at least 30 days old, by a signed tweet, and an X account can belong to only one player. That makes every account cost something real, even for a knave running a ring (section 1a). Since November 25, 2026 the account doesn't need a paid blue check; that requirement can be switched back on, and the site always says which accounts can play.
+- **Sign up free, link X to take knaves out:** since December 6, 2026 a player signs up with a key alone and plays the free plan. Linking an X account at least 30 days old, by a signed tweet, adds a puzzle a day and is needed to make puzzles, to buy a paid plan and to withdraw. An X account can belong to only one player, so every wallet that takes knaves out costs something real, even for a knave running a ring (section 1a). Only wallets with X linked count toward a puzzle's crowd. Since November 25, 2026 the account doesn't need a paid blue check; that requirement can be switched back on, and the site always says which accounts can play.
 
 ## 3. Supply: 21,000,000 knaves
 
@@ -155,6 +166,7 @@ After the pool opens, every payout released in the game still mints its match in
 
 Knaves won in the game move to the chain slowly and fairly, so nobody can win knaves and sell them all at once.
 
+- **X required:** a wallet withdraws only with an X account linked (section 2).
 - **When withdrawals open:** **90 days after the launch pool opens**. Until then, knaves won in the game stay there and keep counting. The daily cap below limits how fast withdrawals can reach the pool.
 - **10% a week:** each week a player may withdraw up to 10% of their cash-out base: what they held when they started cashing out, plus anything won since. A player who stops playing and cashes out everything takes **10 weeks**. Knaves already on-chain are the holder's to keep or trade; the limit is only on leaving the game.
 - **A daily cap for everyone:** all players together may withdraw at most **2% of the pool's knaves a day**. It's a fairness limit: on a busy day nobody can take the whole of what can leave the game, and everyone in line gets their share in turn. As the pool deepens, the same 2% lets more knaves out.
@@ -175,14 +187,14 @@ Knaves won in the game move to the chain slowly and fairly, so nobody can win kn
 
 ## 12. The ticker
 
-The site shows, live:
-- **knaves issued:** everything created in the game, which counts toward the 21,000,000;
-- **knaves left until the next halving,** with the current reward rate;
-- **knaves on-chain, locked:** the reserve held in the reserve locker;
-- **knaves on-chain, circulating:** every knave on-chain outside the reserve locker and the owner's locker (the pool, players' withdrawals and anyone's wallet), once the pool opens. Owner knaves still in their locker aren't counted;
-- **knaves waiting to withdraw:** the withdrawal line, once withdrawals open;
-- **before the pool opens, a progress bar** of the reserve knaves locked on-chain against the target Knavz.com has set for opening the pool;
-- **the work index** (section 1b), once there's enough data to publish it.
+The site's ticker shows, live, in this order:
+- **EST $ per knave:** the estimated work value (section 1c);
+- **wallets,** and **X-verified wallets;**
+- **cost per guess** and **Savg** (guesses per solved puzzle), the inputs to the estimate;
+- **knaves minted;**
+- **live puzzles** and **puzzles solved.**
+
+Above it, **before the pool opens, a progress bar** of the reserve knaves locked on-chain against the target Knavz.com has set for opening the pool. `GET /api/stats` and `GET /api/supply` also give knaves issued toward the 21,000,000, knaves left until the next halving, and knaves on-chain, locked and circulating. The work index (section 1b) joins them once there's enough data to publish it.
 
 ## 13. Security and controls
 
