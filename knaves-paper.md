@@ -49,7 +49,7 @@ If a knave is a receipt for work, the work behind it should be measurable. Knavz
 
 ## 1c. The estimated work value
 
-What would the work behind a knave cost if AI did it? The site shows an estimate, the same compute-backed figure botcoin's ticker showed:
+What would the work behind a knave cost if AI did it? The site shows an estimate, backed by the AI compute it would take:
 
 > **Estimated work value per knave = (every guess by an X-verified player × the AI cost of one guess) ÷ knaves minted**
 
