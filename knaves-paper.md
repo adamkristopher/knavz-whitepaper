@@ -51,10 +51,10 @@ If a knave is a receipt for work, the work behind it should be measurable. Knavz
 
 What would the work behind a knave cost if AI did it? The site shows an estimate, the same compute-backed figure botcoin's ticker showed:
 
-> **Estimated work value per knave = (all guesses × the AI cost of one guess) ÷ knaves minted**
+> **Estimated work value per knave = (every guess by an X-verified player × the AI cost of one guess) ÷ knaves minted**
 
 - **The AI cost of one guess:** 40,000 tokens in and 12,000 out, at the average published API price of the most capable model from four labs. On December 6, 2026 that's Claude Fable 5.2 ($8 / $40 per million tokens in / out), GPT-6.2 Astra ($8 / $40), Gemini 4 Carbon ($4 / $20) and Grok 4.7 ($2 / $6): **$0.538 a guess.** The list is updated when prices change, with the date shown.
-- **All guesses:** every guess ever made, right or wrong, by every player. **Knaves minted:** players' and the reserve's.
+- **Guesses:** every guess ever made, right or wrong, by a player with X linked. Wallets without X cost nothing to make, so their guesses don't count, and a farm can't pump the estimate. **Knaves minted:** players' and the reserve's, the reserve's half included, as the site's supply figures show them, so anyone can check the number.
 - **On December 6, 2026:** 27 guesses and 52 knaves minted, so **EST $0.28 a knave.** Harder puzzles take more guesses per knave, so the estimate rises; halvings mint fewer knaves for the same work, so it rises again.
 - **It's an estimate, not a price.** It says what the work behind each knave would cost in AI compute. It's not a quote, an offer or a promise of what a knave will sell for: only the open market, once the pool opens, sets that. It moves with AI prices: cheaper models lower it.
 
