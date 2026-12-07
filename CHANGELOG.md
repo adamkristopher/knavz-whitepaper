@@ -2,11 +2,11 @@
 
 What changed in the white paper. Each version carries the same tag as the knavz.com release it ships with (`vYYYY.MM.DD`), published as a GitHub release. Any change to the rules is announced on knavz.com before it takes effect.
 
-## Unreleased
+## v2026.12.07
 
 **Sign up free. EST on the ticker.**
 
-- **§1c The estimated work value (new):** a compute-backed figure, X-verified players' guesses × the AI cost of one guess ÷ knaves minted (the reserve's half included), about $0.28 a knave on December 6, 2026. It's an estimate of the work behind each knave, not a price.
+- **§1c The estimated work value (new):** a compute-backed figure, X-verified players' guesses × the AI cost of one guess ÷ knaves minted (the reserve's half included), about $0.27 a knave on December 7, 2026. It's an estimate of the work behind each knave, not a price.
 - **§1b The work index:** stays in minutes. The "no dollar figure" line is replaced by a pointer to §1c.
 - **§1a, §2 and §10:** no X account is needed to sign up and play. X is needed to make puzzles, to buy a paid plan and to withdraw. Only X-linked wallets count toward a puzzle's crowd.
 - **§12 The ticker:** EST per knave, wallets, X-verified wallets, cost per guess, Savg, knaves minted, live puzzles, puzzles solved.
